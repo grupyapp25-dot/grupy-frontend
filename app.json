@@ -1,29 +1,50 @@
 {
   "expo": {
-    "name": "chillow",
-    "slug": "chillow",
+    "name": "Grupy",
+    "slug": "grupy",
+    "scheme": "grupy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.tonino7992.grupy",
+      "supportsTablet": false,
+      "buildNumber": "2"
     },
     "android": {
+      "package": "com.tonino7992.grupy",
+      "versionCode": 2,
+      "permissions": [
+        "READ_MEDIA_IMAGES"
+      ],
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Grupy usa le foto per impostare l'immagine profilo."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "26a9c3de-66f3-4920-b362-c26205bf5590"
+      }
+    },
+    "owner": "tonino7992"
   }
 }
